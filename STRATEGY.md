@@ -68,3 +68,5 @@ positions keep their peak trackers and are retried on the next batch.
   bad symbol cannot take down the whole batch.
 - History per symbol is capped at 240 closes, so memory stays bounded on
   long runs.
+
+Validated locally before submission.
